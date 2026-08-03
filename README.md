@@ -2,7 +2,7 @@
 
 InfoBot is a full-stack chatbot that lets you upload any `.txt` or `.pdf` document (or point it at a URL) and immediately start asking questions about it. It uses classical NLP techniques **TF-IDF** and **cosine similarity** to find the most relevant sentence in the document for any query, while handling everyday conversational intents (greetings, thanks, etc.) with rule-based matching.
 
-![Project Screenshot](images\demo.png)
+![Project Screenshot](./images/demo.png)
 
 ---
 
